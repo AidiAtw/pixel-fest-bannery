@@ -1,0 +1,177 @@
+@font-face { font-family: "Pixel"; src: url("fonts/pixel-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Pixel"; src: url("fonts/pixel.woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-400-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-400.woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Rubik"; font-weight: 800; src: url("fonts/rubik-800-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Rubik"; font-weight: 800; src: url("fonts/rubik-800.woff2"); unicode-range: U+0100-024F; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 300px;
+  height: 250px;
+  overflow: hidden;
+}
+
+.banner {
+  position: relative;
+  display: block;
+  width: 300px;
+  height: 250px;
+  overflow: hidden;
+  background: #14112b;
+  background-image: radial-gradient(#3a2f7a 1px, transparent 1px);
+  background-size: 12px 12px;
+  border-bottom: 4px solid #ff3d7f;
+  color: white;
+  text-decoration: none;
+  font-family: "Rubik", sans-serif;
+  text-align: center;
+}
+
+/* cela animace trva 8 s a opakuje se */
+.pad-wrap, .logo, .l1, .l2, .info, .cta {
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+}
+
+.pad-wrap {
+  position: absolute;
+  top: 14px;
+  left: 0;
+  width: 100%;
+  animation-name: pad;
+}
+
+.pad {
+  width: 80px;
+  height: 40px;
+}
+
+@keyframes pad {
+  0% { transform: translateX(-200px); }
+  8% { transform: translateX(10px); }
+  11% { transform: translateX(0); }
+  15% { transform: translateY(-8px); }
+  19% { transform: translateY(0); }
+  90% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+
+.logo {
+  position: absolute;
+  top: 64px;
+  width: 100%;
+  font-family: "Pixel";
+  font-size: 19px;
+  color: #ffd23f;
+  text-shadow: 3px 3px 0 #ff3d7f;
+  animation-name: logo;
+}
+
+.logo span {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #2de2e6;
+  text-shadow: none;
+}
+
+/* blikani jako pri zapinani stare hry */
+@keyframes logo {
+  0%, 10% { opacity: 0; }
+  11% { opacity: 1; }
+  12% { opacity: 0; }
+  13% { opacity: 1; }
+  14% { opacity: 0.2; }
+  16%, 90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+h1 {
+  position: absolute;
+  top: 110px;
+  width: 100%;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+h1 span {
+  display: block;
+}
+
+h1 b {
+  color: #ffd23f;
+}
+
+.l1 { animation-name: slide-left; }
+.l2 { animation-name: slide-right; }
+
+@keyframes slide-left {
+  0%, 22% { opacity: 0; transform: translateX(-40px); }
+  28%, 90% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; }
+}
+
+@keyframes slide-right {
+  0%, 28% { opacity: 0; transform: translateX(40px); }
+  34% { opacity: 1; transform: translateX(0) scale(1.1); }
+  38%, 90% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; }
+}
+
+.info {
+  position: absolute;
+  top: 164px;
+  width: 100%;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #c9c3ef;
+  animation-name: info;
+}
+
+@keyframes info {
+  0%, 40% { opacity: 0; }
+  46%, 90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.cta {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  margin-left: -78px;
+  width: 156px;
+  padding: 10px 0;
+  font-family: "Pixel";
+  font-size: 10px;
+  color: #14112b;
+  background: #ffd23f;
+  box-shadow: 4px 4px 0 #ff3d7f;
+  animation-name: cta;
+}
+
+@keyframes cta {
+  0%, 48% { opacity: 0; transform: translateY(20px); }
+  54% { opacity: 1; transform: translateY(0); }
+  60%, 68%, 76% { transform: scale(1); }
+  64%, 72% { transform: scale(1.08); }
+  90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.banner:hover .cta {
+  background: #2de2e6;
+}
+
+/* kdo ma vypnute animace v systemu, uvidi rovnou hotovy banner */
+@media (prefers-reduced-motion: reduce) {
+  .pad-wrap, .logo, .l1, .l2, .info, .cta {
+    animation: none;
+  }
+}

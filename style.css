@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f5f3ee;
+  color: #222;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.top {
+  background: #1f2a44;
+  color: white;
+}
+
+.top .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.brand {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #cdd6ea;
+  text-decoration: none;
+  margin-left: 16px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* reklamni plochy - maji pevne misto, takze nic neprekryvaji */
+.ad {
+  text-align: center;
+}
+
+.ad-label {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 3px;
+}
+
+.ad-leaderboard {
+  margin: 18px auto;
+  padding: 0 16px;
+}
+
+.ad-leaderboard img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.ad-rectangle {
+  margin-bottom: 24px;
+}
+
+.ad-rectangle iframe {
+  display: block;
+  margin: 0 auto;
+  border: 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+article {
+  background: white;
+  padding: 24px 32px;
+  border: 1px solid #e2ded4;
+}
+
+.kategorie {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #b0302f;
+  margin: 0;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 6px 0;
+}
+
+.meta {
+  color: #777;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.perex {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.box {
+  background: white;
+  border: 1px solid #e2ded4;
+  padding: 16px 20px;
+}
+
+.box h3 {
+  margin-top: 0;
+}
+
+.box a {
+  color: #1f2a44;
+}
+
+footer {
+  background: #1f2a44;
+  color: #cdd6ea;
+  font-size: 14px;
+  padding: 16px 0;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  article {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}

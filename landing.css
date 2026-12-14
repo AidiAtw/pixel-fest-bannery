@@ -1,0 +1,91 @@
+@font-face { font-family: "Pixel"; src: url("fonts/pixel-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Pixel"; src: url("fonts/pixel.woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-400-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-400.woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Rubik"; font-weight: 800; src: url("fonts/rubik-800-latin.woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Rubik"; font-weight: 800; src: url("fonts/rubik-800.woff2"); unicode-range: U+0100-024F; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #14112b;
+  background-image: radial-gradient(#3a2f7a 1px, transparent 1px);
+  background-size: 12px 12px;
+  color: white;
+  font-family: "Rubik", sans-serif;
+  text-align: center;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 50px 16px;
+}
+
+.pad {
+  width: 140px;
+  height: 70px;
+}
+
+.logo {
+  font-family: "Pixel";
+  font-size: 34px;
+  color: #ffd23f;
+  text-shadow: 4px 4px 0 #ff3d7f;
+  margin: 20px 0;
+}
+
+.logo span {
+  display: block;
+  font-size: 18px;
+  color: #2de2e6;
+  text-shadow: none;
+  margin-top: 10px;
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 32px;
+}
+
+h1 b {
+  color: #ffd23f;
+}
+
+.info {
+  color: #c9c3ef;
+}
+
+ul {
+  text-align: left;
+  display: inline-block;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.cta {
+  display: inline-block;
+  font-family: "Pixel";
+  font-size: 13px;
+  color: #14112b;
+  background: #ffd23f;
+  padding: 16px 20px;
+  box-shadow: 5px 5px 0 #ff3d7f;
+  line-height: 1.6;
+}
+
+.zdroj {
+  margin-top: 30px;
+  color: #2de2e6;
+  font-size: 14px;
+}
+
+.pozn {
+  color: #7d77a8;
+  font-size: 12px;
+}
+
+@media (max-width: 500px) {
+  .logo { font-size: 24px; }
+  h1 { font-size: 24px; }
+}
