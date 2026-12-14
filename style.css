@@ -51,11 +51,11 @@ nav a:hover {
 }
 
 /* reklamni plochy - maji pevne misto, takze nic neprekryvaji */
-.ad {
+.rek {
   text-align: center;
 }
 
-.ad-label {
+.rek-popisek {
   display: block;
   font-family: Arial, sans-serif;
   font-size: 11px;
@@ -65,23 +65,23 @@ nav a:hover {
   margin-bottom: 3px;
 }
 
-.ad-leaderboard {
+.rek-siroky {
   margin: 18px auto;
   padding: 0 16px;
 }
 
-.ad-leaderboard img {
+.rek-siroky img {
   display: block;
   margin: 0 auto;
   max-width: 100%;
   height: auto;
 }
 
-.ad-rectangle {
+.rek-ctverec {
   margin-bottom: 24px;
 }
 
-.ad-rectangle iframe {
+.rek-ctverec iframe {
   display: block;
   margin: 0 auto;
   border: 0;
